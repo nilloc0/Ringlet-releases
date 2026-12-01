@@ -1,9 +1,9 @@
 {
-  "build": 16,
-  "version": "3.6",
-  "notes": "Fixes the dark square around the lock screen ring, plus a What's New window after updates.",
-  "url": "https://github.com/nilloc0/ringlet-releases/releases/download/v3.6/Ringlet-3.6.dmg",
-  "sha256": "861754347804c9e104f8428e6e3a3f476f761a9e4f2a16bb21f7c1cbd023fab5",
-  "signature": "GHtzCSZBuMsDGEurO0G7i7E2xcgS+e2/GqKb6Ke6v8mK4oqFUFuuMfZBKjnTsmq/Tv6J9ra8OgKgjBykBM4fDg==",
+  "build": 18,
+  "version": "4.1",
+  "notes": "Fixes for Energy Mode, Keep Awake, one-click headphones and monitor brightness.",
+  "url": "https://github.com/nilloc0/ringlet-releases/releases/download/v4.1/Ringlet-4.1.dmg",
+  "sha256": "7a9a4707ed1fbeac759ed59d489905334fca83227b55ce25003a2073d3dd9471",
+  "signature": "r7LHlWJGv5eriJQBopyzVDxBfiKOmYohTgr5f59xGRUsBvdOfihxsknr1coRdN0mPtLgLPP3uqV0g8JyWBOrCQ==",
   "revoked": []
 }
