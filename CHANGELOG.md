@@ -1,5 +1,81 @@
 # Changelog
 
+## Ringlet 5.0 (build 20)
+
+A fresh look, and a Ringlet that's yours.
+
+### New
+
+- **Make it yours.** Pick any color for the ring, make your own profiles with their own names and icons, and choose which pieces show when the icon unfolds, in your order.
+- **Share your look.** Copy your setup as a short code. A friend pastes it in and gets your ring, colors and all.
+- **A new Settings.** A sidebar with everything in its place, and visual pickers for style, color, profile and hover.
+- **One panel for everything.** Colored icons and only what matters up front. Mute, Keep Awake and Energy Mode now live in a row at the bottom of the panel, and right-click opens the panel too. Option-click the icon for Settings and Quit.
+- **Pop the panel out.** Drag the panel away from the menu bar and it becomes its own floating window.
+
+### Better
+
+- **Lighter in the background.** Ringlet idles at about half the CPU it used before and slows right down while your displays sleep.
+- **Steadier numbers.** CPU and memory no longer flicker between nearby values.
+- **Your monitor's real name** shows next to its brightness slider.
+- The panel always stays fully on screen.
+
+### Fixed
+
+- Ringlet no longer freezes at launch while macOS waits for Bluetooth permission.
+- The lock screen stops its timers while your displays sleep.
+
+## Ringlet 4.1 (build 18)
+
+### Fixed
+- Energy Mode works on desktop Macs (it was changing the battery setting on Macs without one) and on Macs without High Power, which use the older Low Power switch.
+- The Energy Mode switch no longer asks the system for the current mode every second while the Battery page is open.
+- Keep Awake ends on time even if the Mac slept in between, and keeps counting while a menu is open.
+- "Using the Most Energy" stops checking as soon as the panel closes, even if macOS never told the page it went away.
+- One-click headphones now really lists the ones you used last. macOS reports the same "last used" time for every device, so Ringlet keeps track itself.
+- External monitor brightness picks up changes made with the monitor's own buttons, reconnects after the monitor wakes from sleep, and won't show the wrong monitor's name when AirPlay or Sidecar screens are connected.
+- Quitting Ringlet from Activity Monitor or an installer is no longer reported as a crash on the next launch.
+- Checks your Focus status every 6 seconds instead of every 2.5 while the panel is closed, a little less work in the background.
+
+## Ringlet 4.0 (build 17)
+
+### New
+- **Energy Mode switcher.** Low Power, Automatic and High Power (on Macs that have it), like Apple's battery menu: on the Battery page and in the right-click menu. It sets the mode for what you're running on right now, battery or power adapter, so each keeps its own. macOS asks for your password or Touch ID to change it. Replaces the old Low Power Mode switch.
+- **Keep Awake.** Right-click > Keep Awake keeps your Mac and its screen from sleeping for 30 minutes, 1, 2 or 5 hours, or until you turn it off. The menu shows how long is left, and it lets go on its own.
+- **Using the Most Energy.** The Battery page shows the three apps using the most energy right now (Chrome's helpers count as Chrome), the same measure as Activity Monitor. It only checks while the page is open.
+- **External monitor brightness.** Monitors that support DDC (most do) get their own brightness slider in the right-click menu, next to the Mac's. Hover a slider to see which screen it controls.
+- **Battery health history.** Ringlet saves your battery's capacity and cycle count once a day, and the Battery page shows the trend as a small chart: "Since Aug 1: 99% to 96%, 46 cycles".
+- **One-click headphones.** Your two most-used headphones show up in the right-click menu: Connect AirPods Max, Disconnect AirPod pro 3s. Other people's AirPods you paired once are left out.
+
+### Improved
+- **Lighter on your battery.** Ringlet uses about a third of the CPU it did at idle: Wi-Fi signal is checked every 5 seconds instead of every second while the panel is closed (instantly when you change networks), and the icon only redraws when a change is big enough to see.
+
+## Ringlet 3.6 (build 16)
+
+### Fixed
+- No more dark square around the lock screen ring: its shadow is soft and follows the ring, and the green charging glow isn't clipped.
+- At your Charge Limit the lock screen reads "Charge limit reached" instead of cutting off, and the greyed-out Charge to Full Now button shows up on light wallpapers.
+- The lock screen ring sits a little lower, away from the clock.
+
+### New
+- **What's New.** After an update, Ringlet shows that version's release notes once. Open them again from Settings > General > Help.
+
+## Ringlet 3.5 (build 15)
+
+### New
+- **Liquid Glass.** The panel's cards and profile buttons are Liquid Glass on macOS 26 and later, tinted with your ring's color. A Glass tint slider in Settings > Icon goes from clear to tinted, and each profile keeps its own tint, so the glass shifts color when you plug into a display or leave.
+- **Ringlet on the lock screen (beta).** While your Mac is locked, your ring shows between the clock and the password field, with battery status and your AirPods and keyboard levels underneath. Moments play there too. Click the ring and it rolls back to the middle and swallows everything; click again and it rolls out, with your status beside it and the rest popping out underneath. It's built into Ringlet, no extra app, never takes your typing away from the password field, and goes away the moment you unlock. Turn it on in Settings > General. It's still in beta: report anything odd on GitHub.
+  - **Charge to Full Now** on the lock screen when your battery is on hold, for when you lock up and leave.
+  - **While you were away:** "Locked 2h 14m · used 6%", so you can see if something drained your battery while you were gone.
+  - **Now Playing** from Apple Music and Spotify, with artwork, play/pause, skip and a bar showing how far into the song you are. A switch hides song names and artwork if you'd rather not show them.
+  - **Plugging in while locked** makes the ring swell with a green glow, like iPhone StandBy.
+- **OLED Care.** A setting near the top of Settings > General that slowly moves the lock screen ring a few points every few minutes, so nothing sits in one spot all night. Off by default.
+- The lock screen steps aside while a screen saver is running.
+
+### Improved
+- **Charge to Full Now respects your Charge Limit.** If you capped charging at, say, 95% in System Settings > Battery, the button charges to 95%, not 100%, and greys out once you're there. The status reads "Charged to your 95% limit" in the panel and "Charge limit reached" on the lock screen.
+- The lock screen ring now centers on every display you have connected, shows up reliably on all of them (even a display that wakes up late), re-centers if you plug in or unplug a display while locked, and updates twice a second.
+- **Sharper unfolded icons.** The battery is drawn to its real level instead of jumping in quarters, glows green on power, and shows a bolt while charging. Volume shows its percentage like the others, and headphones show which ones (AirPods, AirPods Max) in blue. Ethernet gets its own icon instead of a globe. CPU, memory and disk stay monochrome until they're worth noticing, then turn orange or red.
+
 ## Ringlet 3.2 (build 10)
 
 ### New
