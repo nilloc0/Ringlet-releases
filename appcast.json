@@ -1,9 +1,9 @@
 {
-  "build": 18,
-  "version": "4.1",
-  "notes": "Fixes for Energy Mode, Keep Awake, one-click headphones and monitor brightness.",
-  "url": "https://github.com/nilloc0/ringlet-releases/releases/download/v4.1/Ringlet-4.1.dmg",
-  "sha256": "7a9a4707ed1fbeac759ed59d489905334fca83227b55ce25003a2073d3dd9471",
-  "signature": "r7LHlWJGv5eriJQBopyzVDxBfiKOmYohTgr5f59xGRUsBvdOfihxsknr1coRdN0mPtLgLPP3uqV0g8JyWBOrCQ==",
+  "build": 20,
+  "version": "5.0",
+  "notes": "Ringlet 5.0: pick any color, make your own profiles, share your look, and a new Settings and panel.",
+  "url": "https://github.com/nilloc0/ringlet-releases/releases/download/v5.0/Ringlet-5.0.dmg",
+  "sha256": "42bd4d5e05c4bb902804d8330bb2d6c1205bf181d0be3c8281c0b630952b5572",
+  "signature": "319FRd32JOlhfKfLvZldlv1PI/EZ6aeeS1wxPeWtteTjkbpc3/Cu4p/orUcPJMMeT7TRUyWvR4KhJMVwdbHGBw==",
   "revoked": []
 }
