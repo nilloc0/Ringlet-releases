@@ -1,9 +1,9 @@
 {
-  "build": 20,
-  "version": "5.0",
-  "notes": "Ringlet 5.0: pick any color, make your own profiles, share your look, and a new Settings and panel.",
-  "url": "https://github.com/nilloc0/ringlet-releases/releases/download/v5.0/Ringlet-5.0.dmg",
-  "sha256": "42bd4d5e05c4bb902804d8330bb2d6c1205bf181d0be3c8281c0b630952b5572",
-  "signature": "319FRd32JOlhfKfLvZldlv1PI/EZ6aeeS1wxPeWtteTjkbpc3/Cu4p/orUcPJMMeT7TRUyWvR4KhJMVwdbHGBw==",
+  "build": 21,
+  "version": "5.1",
+  "notes": "Per-app volume: a slider for every app that plays sound.",
+  "url": "https://github.com/nilloc0/ringlet-releases/releases/download/v5.1/Ringlet-5.1.dmg",
+  "sha256": "b02657bf1bd4c9ca9ac7c03fc4650aff2b01ed177a30466cbec4ced002e1820e",
+  "signature": "S1Yuw2BzFbHU4vKKwS982ok9+I7yfgYSCFCLyj6XGf1BhXB3DgSRC54iL3ZyWAkoDgG0n7TJCfpkc/3nsp4jAg==",
   "revoked": []
 }
