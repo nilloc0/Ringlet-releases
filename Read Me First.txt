@@ -3,13 +3,18 @@ Ringlet
 
 Battery, Wi-Fi, sound and system stats in one menu bar ring.
 
-- Click the ring to open the panel. Click a row to dig in: Wi-Fi networks,
-  Bluetooth devices, sound output, battery health, network, CPU, memory, disk.
-- Right click for quick controls: volume, brightness, profiles, mute.
+- Click the ring (or right click it) to open the panel. Click a row to dig in:
+  Wi-Fi networks, Bluetooth devices, sound output, battery health, network,
+  CPU, memory, disk.
+- Volume, brightness, profiles, Mute, Keep Awake and Energy Mode are all in
+  the panel.
+- Drag the panel away from the menu bar and it becomes its own window.
 - The ring plays short animations ("moments") when you plug in, mute, lose the
-  network, connect AirPods or turn on a Focus.
-- Settings (right click > Settings) is where you set up your profiles, the
-  lock screen, Liquid Glass tint and moments.
+  network, connect AirPods or turn on a Focus. They follow Reduce Motion.
+- Settings (the Settings button at the bottom of the panel) is where you set
+  up your look, profiles, the lock screen and moments, or share your look as
+  a code.
+- Option-click the ring for a small menu with Settings and Quit.
 
 
 INSTALLING
@@ -37,8 +42,9 @@ PERMISSIONS
 
 macOS may ask for Bluetooth (your devices and their batteries), Location (only
 so macOS will show your Wi-Fi network's name), Focus (to know when one is on)
-and control of Music or Spotify (for the lock screen player). Ringlet does
-nothing else with them. After an update, macOS may ask again: click Allow.
+and control of Music or Spotify (for the lock screen player). Ringlet only
+asks when you turn on something that needs it, and does nothing else with
+them. Settings > General > Permissions shows each one.
 
 
 YOUR LICENSE KEY
@@ -51,5 +57,6 @@ key you get a 14 day trial with everything working.
 IF SOMETHING GOES WRONG
 -----------------------
 
-Settings > License > Copy Report, then send it over. It has the log and any
-crash details.
+Settings > About > Send Feedback. It copies a report with the log and any
+crash details (your license serial and device names are left out) so you
+can paste it in.
