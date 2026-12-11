@@ -1,5 +1,24 @@
 # Changelog
 
+## Ringlet 5.1 (build 21)
+
+Every app gets its own volume.
+
+### New
+
+- **Per-app volume.** Each app playing sound gets its own slider in the panel, right under the main volume. Turn a loud video down without touching your music. Click an app's icon to mute it, and click again to bring it back. The Sound page lists every app that has used audio. Your levels are remembered, even after an app quits. The first time you move a slider, macOS asks you to allow System Audio Recording. Ringlet uses that only to change the volume, and never records or saves any audio. Needs macOS 14.2 or later.
+
+### Better
+
+- **Works with VoiceOver.** Buttons, pickers and controls now have proper labels.
+- **Respects Reduce Motion.** With Reduce Motion on in System Settings, Ringlet's animations stay calm.
+- **Focus permission from Settings.** You can allow Focus access right where the Focus options are.
+- **Safer feedback reports.** Your name, network names and other personal details are removed before a report is copied.
+
+### Fixed
+
+- Open at login works reliably. If macOS still needs your approval, Ringlet opens Login Items for you.
+
 ## Ringlet 5.0 (build 20)
 
 A fresh look, and a Ringlet that's yours.
