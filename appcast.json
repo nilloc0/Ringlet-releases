@@ -1,9 +1,9 @@
 {
-  "build": 21,
-  "version": "5.1",
-  "notes": "Per-app volume: a slider for every app that plays sound.",
-  "url": "https://github.com/nilloc0/ringlet-releases/releases/download/v5.1/Ringlet-5.1.dmg",
-  "sha256": "b02657bf1bd4c9ca9ac7c03fc4650aff2b01ed177a30466cbec4ced002e1820e",
-  "signature": "S1Yuw2BzFbHU4vKKwS982ok9+I7yfgYSCFCLyj6XGf1BhXB3DgSRC54iL3ZyWAkoDgG0n7TJCfpkc/3nsp4jAg==",
+  "build": 22,
+  "version": "5.2",
+  "notes": "Bug fixes and small improvements.",
+  "url": "https://github.com/nilloc0/ringlet-releases/releases/download/v5.2/Ringlet-5.2.dmg",
+  "sha256": "5987fb03202ed6f3175de0c03c60d7386296be553b8b74bdc8f011dd22d98852",
+  "signature": "oJ8CbmpPQcMsFIIX/ymRQM4afFB8YS6OZOio6GPjZ97UQ+HgcJY9jDaJpRORO9M9GyadtE+ek8kbPwBcJ4yUDw==",
   "revoked": []
 }
