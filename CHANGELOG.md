@@ -1,5 +1,13 @@
 # Changelog
 
+## Ringlet 5.2 (build 22)
+
+Bug fixes and small improvements under the hood.
+
+### Fixed
+
+- General stability and reliability fixes.
+
 ## Ringlet 5.1 (build 21)
 
 Every app gets its own volume.
