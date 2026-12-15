@@ -97,7 +97,7 @@ macOS may ask for Bluetooth (your devices and their batteries), Location (only s
 Ringlet is in a **free beta** right now. There's no store and nothing to pay for.
 
 - Every install gets a **14 day trial** with everything unlocked.
-- After that you need a license key. During the beta, keys are free and handed out to a limited number of testers. Want one? [Open an issue](https://github.com/nilloc0/Ringlet-releases/issues/new) and ask.
+- After that you need a license key. During the beta, keys are free and handed out to a limited number of testers.
 - Got a key? **Settings > License > Manage License**, paste it, click **Activate**.
 - Keys are for one person, on Macs you own. Please don't share them. See [LICENSE.txt](LICENSE.txt) for the full terms.
 
